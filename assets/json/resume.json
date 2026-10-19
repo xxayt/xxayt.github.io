@@ -58,8 +58,8 @@
             "endDate": "Now",
             "summary": "",
             "highlights": [
-                "Video MLLM",
-                "Video Understanding",
+                "Omni-modal LLM",
+                "Efficient Audio-Visual Understanding",
                 "Video Temporal Grounding"
             ]
         },

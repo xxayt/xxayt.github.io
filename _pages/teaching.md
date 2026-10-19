@@ -9,10 +9,11 @@ nav_order: 3
 
 #### Reviewer
 
-- ACM International Conference on Multimedia **(ACMMM)**, 2024
-- IEEE/CVF Conference on Computer Vision and Pattern Recognition **(CVPR)**, 2026
-- International Conference on Machine Learning **(ICML)**, 2026
+- International Conference on Learning Representations **(ICLR)**, 2027
 - Advances in Neural Information Processing Systems **(NeurIPS)**, 2026
+- International Conference on Machine Learning **(ICML)**, 2026
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition **(CVPR)**, 2026
+- ACM International Conference on Multimedia **(ACMMM)**, 2024
 
 #### Teaching Assistant
 

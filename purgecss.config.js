@@ -14,7 +14,9 @@ module.exports = {
         standard: [
             'research-interests',
             'research-highlight',
-            'method-badge'
+            'method-badge',
+            'medium-zoom-overlay',
+            'medium-zoom-image--opened'
         ],
         greedy: [
             /^method-/
