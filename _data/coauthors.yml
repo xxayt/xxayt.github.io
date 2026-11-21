@@ -24,9 +24,17 @@
   - firstname: ["Jie", "J."]
     url: https://yangjie-cv.github.io/
 
+"Zhang":
+  - firstname: ["Daoze", "D."]
+    url: https://daozezhang.github.io/
+
+"Tang":
+  - firstname: ["Changli", "C."]
+    url: https://scholar.google.com/citations?user=RzIjbf0AAAAJ
+
 "Rao":
   - firstname: ["Fengyun", "F."]
-    url: https://scholar.google.com/citations?user=38dACd4AAAAJ&hl=zh-CN&oi=ao
+    url: https://scholar.google.com/citations?user=38dACd4AAAAJ
 
 "Fu":
   - firstname: ["Yuhan", "Y."]

@@ -70,6 +70,10 @@ img {
     z-index: 2001;
 }
 
+.preview.medium-zoom-image--opened {
+    border-radius: 0.5px !important;
+}
+
 blockquote {
     background: var(--global-bg-color);
     border-left: 5px solid var(--global-theme-color);

@@ -11,6 +11,8 @@
     {%- if site.enable_publication_thumbnails -%}
     <div class="col-sm-13 {% if entry.abbr %}abbr{% endif %} {% if entry.preview %}preview{% endif %}">
         {%- if entry.abbr -%}
+        {%- assign default_badge_label = entry.abbr | append: ' ' | append: entry.year -%}
+        {%- assign badge_label = entry.badge_label | default: default_badge_label -%}
         {%- if site.data.venues[entry.abbr] -%}
         {%- assign venue_style = nil -%}
         {%- if site.data.venues[entry.abbr].color != blank -%}
@@ -18,9 +20,9 @@
         -%}
         {%- endif -%}
         <abbr class="badge" {% if venue_style %}{{venue_style}}{% endif %}><a
-                href="{{site.data.venues[entry.abbr].url}}">{{entry.abbr}} {{entry.year}}</a></abbr>
+                href="{{site.data.venues[entry.abbr].url}}">{{badge_label}}</a></abbr>
         {%- else -%}
-        <abbr class="badge">{{entry.abbr}} {{entry.year}}</abbr>
+        <abbr class="badge">{{badge_label}}</abbr>
         {%- endif -%}
         {%- endif -%}
 
