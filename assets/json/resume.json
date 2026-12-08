@@ -26,10 +26,11 @@
         {
             "institution": "Renmin University of China",
             "url": "https://www.ruc.edu.cn/",
+            "logo": "ruc.png",
             "location": "Beijing, China",
             "area": "Computer Science and Technology",
             "studyType": "Ph.D.",
-            "startDate": "2024-9",
+            "startDate": "2024-09",
             "endDate": "Now",
             "score": "",
             "courses": []
@@ -37,11 +38,12 @@
         {
             "institution": "Sichuan University",
             "url": "https://www.scu.edu.cn/",
+            "logo": "scu.png",
             "location": "Chengdu, China",
             "area": "Computer Science and Technology",
             "studyType": "B.Eng.",
-            "startDate": "2020-9",
-            "endDate": "2024-6",
+            "startDate": "2020-09",
+            "endDate": "2024-06",
             "score": "3.80/4.00",
             "courses": []
         }
@@ -51,26 +53,41 @@
         {
             "place": "WeChat Vision, Tencent",
             "place_url": "https://www.tencent.com",
+            "logo": "wechat.png",
             "position": "Algorithm Research Intern",
             "advisor": "Fengyun Rao",
             "advisor_url": "https://scholar.google.com/citations?user=38dACd4AAAAJ",
+            "advisors": [
+                {
+                    "name": "Fengyun Rao",
+                    "url": "https://scholar.google.com/citations?user=38dACd4AAAAJ"
+                },
+                {
+                    "name": "Tianyi Wang"
+                },
+                {
+                    "name": "Jie Yang",
+                    "url": "https://yangjie-cv.github.io/"
+                }
+            ],
             "startDate": "2025-07",
             "endDate": "Now",
             "summary": "",
             "highlights": [
+                "Omni-modal Full-Duplex Model",
                 "Omni-modal LLM",
-                "Efficient Audio-Visual Understanding",
-                "Video Temporal Grounding"
+                "Efficient Audio-Visual Understanding"
             ]
         },
         {
             "place": "Commercial Intelligence Generation Center, Kuaishou",
             "place_url": "https://www.kuaishou.com/cn",
+            "logo": "kuaishou.png",
             "position": "Algorithm Research Intern",
             "advisor": "Quan Chen",
             "advisor_url": "https://scholar.google.com/citations?user=jFQSmp8AAAAJ",
             "startDate": "2023-12",
-            "endDate": "2024-8",
+            "endDate": "2024-08",
             "summary": "",
             "highlights": [
                 "Music Recommendation",
@@ -80,11 +97,12 @@
         {
             "place": "GeWu Lab, Gaoling School of AI, Renmin University of China (RUC)",
             "place_url": "https://gewu-lab.github.io/",
+            "logo": "ruc.png",
             "position": "Research Intern",
             "advisor": "Prof. Di Hu",
             "advisor_url": "https://dtaoo.github.io/",
             "startDate": "2023-03",
-            "endDate": "2023-6",
+            "endDate": "2023-06",
             "summary": "",
             "highlights": [
                 "Multi-Headed Attention",
@@ -94,11 +112,12 @@
         {
             "place": "Biometrics Research Lab, College of Computer Science, Sichuan University (SCU)",
             "place_url": "http://scubrl.org/index",
+            "logo": "scu.png",
             "position": "Research Intern",
             "advisor": "Prof. Qijun Zhao",
             "advisor_url": "http://scubrl.org/qjzhao",
             "startDate": "2022-09",
-            "endDate": "2023-9",
+            "endDate": "2023-09",
             "summary": "",
             "highlights": [
                 "Biometric Identification",
@@ -108,11 +127,12 @@
         {
             "place": "School of Computing, National University of Singapore (NUS)",
             "place_url": "https://www.comp.nus.edu.sg/",
+            "logo": "nus.png",
             "position": "Student of Summer Workshop 2022",
             "advisor": " Prof. TAN Wee Kek",
             "advisor_url": "https://www.comp.nus.edu.sg/~tanwk/",
             "startDate": "2022-05",
-            "endDate": "2022-7",
+            "endDate": "2022-07",
             "summary": "",
             "highlights": [
                 "AIoT"
@@ -120,7 +140,7 @@
         }
     ],
     "volunteer": [],
-    "selected awards & honors": [
+    "selected awards & honors (undergraduate)": [
         {
             "title": "Outstanding Graduate of Sichuan University",
             "date": "2024",

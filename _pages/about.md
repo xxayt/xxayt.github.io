@@ -20,7 +20,7 @@ social: false  # includes social icons at the bottom of the page
 I am a third-year Ph.D. student in the [AI & Media Computing Lab](https://ruc-aimc-lab.github.io) at the [Renmin University of China](https://www.ruc.edu.cn), advised by [Prof. Xirong Li](https://li-xirong.github.io).
 
 I obtained my Bachelor's degree with honors in the Top-notch Program (a class of 15 elite students selected from 400+) from [Sichuan University](https://www.scu.edu.cn) in 2024, under the supervision of [Prof. Qijun Zhao](http://www.scubrl.org/qjzhao).
-I've interned at <img src="/assets/icon/wechat.ico" alt="WeChat" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [Wechat Vision, Tencent](https://www.tencent.com/) and <img src="/assets/icon/kuaishou.ico" alt="KuaiShou" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [KuaiShou](https://www.kuaishou.com/).
+I've interned at <img src="/assets/icon/wechat.png" alt="WeChat" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [Wechat Vision, Tencent](https://www.tencent.com/) and <img src="/assets/icon/kuaishou.png" alt="KuaiShou" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [KuaiShou](https://www.kuaishou.com/).
 
 My research interests center on **Interactive Intelligence**, aiming to build AI systems that continuously perceive, understand, remember, and interact with the real world. This vision is grounded in my research in video understanding, efficient multimodal inference, and cross-modal representation learning:
 
