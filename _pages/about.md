@@ -22,15 +22,19 @@ I am a third-year Ph.D. student in the [AI & Media Computing Lab](https://ruc-ai
 I obtained my Bachelor's degree with honors in the Top-notch Program (a class of 15 elite students selected from 400+) from [Sichuan University](https://www.scu.edu.cn) in 2024, under the supervision of [Prof. Qijun Zhao](http://www.scubrl.org/qjzhao).
 I've interned at <img src="/assets/icon/wechat.ico" alt="WeChat" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [Wechat Vision, Tencent](https://www.tencent.com/) and <img src="/assets/icon/kuaishou.ico" alt="KuaiShou" style="height: 1em; width: 1em; vertical-align: -0.12em;"> [KuaiShou](https://www.kuaishou.com/).
 
-My research interests primarily include:
+My research interests center on **Interactive Intelligence**, aiming to build AI systems that continuously perceive, understand, remember, and interact with the real world. This vision is grounded in my research in video understanding, efficient multimodal inference, and cross-modal representation learning:
 
 <ul class="research-interests">
   <li>
-    <strong>Video Large Language Models:</strong>
-    <span class="research-highlight method-seats">Efficient inference</span> and
-    <span class="research-highlight method-omnipro">proactive assessment</span> of audio-visual understanding.
+    <strong>Omni-modal LLMs:</strong>
+    <span class="research-highlight method-wemm">Open-source</span> and
+    <span class="research-highlight method-seats">efficient</span> audio-visual understanding, with
+    <span class="research-highlight method-omnipro">proactive interaction</span> and
+    <span class="research-highlight method-oin">spoken intention</span> assessment.
+    <a class="method-badge method-wemm" href="https://tencent.github.io/WeMM-Video/">WeMM-Video</a>
     <a class="method-badge method-seats" href="https://xxayt.github.io/SEATS/">SEATS</a>
     <a class="method-badge method-omnipro" href="https://ruixiangzhao.github.io/OmniPro/">OmniPro</a>
+    <a class="method-badge method-oin" href="https://xxayt.github.io/O-IN-Bench/">O-IN-Bench</a>
   </li>
   <li>
     <strong>Cross-modal Video Retrieval:</strong>
